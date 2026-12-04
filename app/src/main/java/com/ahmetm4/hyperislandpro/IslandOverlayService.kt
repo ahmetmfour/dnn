@@ -94,7 +94,7 @@ class IslandOverlayService : Service() {
             action("⏱") { if (timerStarted == 0L) timerStarted = System.currentTimeMillis() else timerStarted = 0L; refresh() }
             root.addView(row)
             root.addView(TextView(this).apply {
-                text = if (timerStarted == 0L) "TIMER  ·  tap ⏱ to start" else "TIMER  ·  ${((System.currentTimeMillis()-timerStarted)/1000)} sec"
+                this.text = if (timerStarted == 0L) "TIMER  ·  tap ⏱ to start" else "TIMER  ·  ${((System.currentTimeMillis()-timerStarted)/1000)} sec"
                 setTextColor(Color.LTGRAY); textSize = 10f; gravity = Gravity.CENTER; setPadding(0, dp(2), 0, dp(3))
             })
         } else if (!expanded && root.childCount > 1) {
