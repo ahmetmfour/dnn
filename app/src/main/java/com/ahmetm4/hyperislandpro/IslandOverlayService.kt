@@ -82,9 +82,9 @@ class IslandOverlayService : Service() {
         headline?.text = if (charging) "⚡  $level% CHARGING" else "●  HYPERISLAND  ·  $level%"
         if (expanded && root.childCount == 1) {
             root.background = background(true)
-            root.addView(TextView(this).apply { text = "${title}\n${text}"; setTextColor(Color.WHITE); textSize = 12f; gravity = Gravity.CENTER; setPadding(0, dp(10), 0, dp(8)) })
+            root.addView(TextView(this).apply { this.text = "${title}\n${text}"; setTextColor(Color.WHITE); textSize = 12f; gravity = Gravity.CENTER; setPadding(0, dp(10), 0, dp(8)) })
             val row = LinearLayout(this).apply { gravity = Gravity.CENTER; orientation = LinearLayout.HORIZONTAL }
-            fun action(label: String, callback: () -> Unit) { row.addView(TextView(this).apply { text = label; textSize = 17f; setTextColor(Color.rgb(205,190,255)); setPadding(dp(10), dp(7), dp(10), dp(7)); setOnClickListener { callback() } }) }
+            fun action(label: String, callback: () -> Unit) { row.addView(TextView(this).apply { this.text = label; textSize = 17f; setTextColor(Color.rgb(205,190,255)); setPadding(dp(10), dp(7), dp(10), dp(7)); setOnClickListener { callback() } }) }
             action("◀") { IslandMedia.controller?.transportControls?.skipToPrevious() }
             action("▶/Ⅱ") {
                 val c = IslandMedia.controller
