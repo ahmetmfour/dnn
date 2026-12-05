@@ -1,29 +1,16 @@
-# HyperIsland Pro for ahmet.m4
+# HyperIsland Pro for ahmet.m4 — v2.0
 
-Native Android Studio project targeting Redmi 12 / HyperOS 2 / Android 15.
+Fresh rebuild for Redmi 12 / HyperOS 2 / Android 15.
 
-## Build
-1. Install Android Studio (current stable) and Android SDK Platform 35.
-2. Open this folder in Android Studio and allow Gradle sync.
-3. Build > Build Bundle(s) / APK(s) > Build APK(s).
-4. Install the generated debug APK on the Redmi 12.
+Features in this build: floating overlay pill, notification listener previews, active media-session metadata and transport controls, charging/battery state, expandable island, simple timer.
 
-## First launch
-- Allow **Display over other apps** from the first setup button.
-- Enable **Notification access** for HyperIsland Pro from the second button.
-- Tap **START HYPERISLAND**.
-- Android 13+ may ask for notification permission.
+## Setup
+1. Install APK.
+2. Open app and grant Display over other apps.
+3. Enable HyperIsland Pro under Notification access.
+4. Return and press START HYPERISLAND.
+5. Start music in a media app; tap island to expand.
 
-## Current foundation
-- Floating pill overlay with expandable premium dark UI.
-- Battery percentage and charging-state indicator.
-- Recent notification title/text (after notification access is enabled).
-- Media play/pause/previous/next when a media session is exposed by the player.
-- Simple elapsed timer display.
+Android/MIUI may restrict background operation. Set battery saver for this app to No restrictions if the service is stopped. Notification previews depend on notification access and on whether the source app exposes title/text. Media controls depend on an active Android media session.
 
-## Important limitations / next iteration
-- Blur is represented by a translucent dark surface with a subtle border. True background blur depends on Android/HyperOS window blur support and should be added after device testing.
-- Call-state UI is not wired in this first foundation; Android permission and telephony behavior vary by device/region.
-- Notification access exposes notification content. Use only on your own device and keep access enabled only if you want this feature.
-- Xiaomi battery/background management may stop overlays; allow the app to run in the background if HyperOS prompts you.
-- This is a starter implementation, not a tested release APK. Build and test on the target phone before daily use.
+Blurred/translucent system-level effects, phone-call state and lock-screen behavior are not claimed as complete in this version.
