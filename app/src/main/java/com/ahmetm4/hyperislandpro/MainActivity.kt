@@ -24,8 +24,7 @@ class MainActivity : Activity() {
         window.statusBarColor = Color.rgb(8, 8, 13); window.navigationBarColor = Color.rgb(8, 8, 13)
         val root = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL; setPadding(dp(22), dp(30), dp(22), dp(24)); setBackgroundColor(Color.rgb(8,8,13)) }
         root.addView(TextView(this).apply { text = "HYPERISLAND PRO"; setTextColor(Color.rgb(190,165,255)); textSize=13f; letterSpacing=.18f; typeface=Typeface.DEFAULT_BOLD })
-        root.addView(TextView(this).apply { text="A smarter island.
-Built for HyperOS."; setTextColor(Color.WHITE); textSize=30f; typeface=Typeface.create("sans-serif",Typeface.BOLD); setPadding(0,dp(14),0,dp(8)) })
+        root.addView(TextView(this).apply { text="A smarter island.\nBuilt for HyperOS."; setTextColor(Color.WHITE); textSize=30f; typeface=Typeface.create("sans-serif",Typeface.BOLD); setPadding(0,dp(14),0,dp(8)) })
         root.addView(TextView(this).apply { text="HyperOS 2 · Android 15 · Redmi 12"; setTextColor(Color.LTGRAY); textSize=14f; setPadding(0,0,0,dp(22)) })
         status = TextView(this).apply { setTextColor(Color.rgb(190,165,255)); textSize=13f; typeface=Typeface.DEFAULT_BOLD; setPadding(0,dp(8),0,dp(14)) }; root.addView(status)
         fun button(label:String, action:()->Unit) { root.addView(Button(this).apply { text=label; isAllCaps=false; textSize=14f; setTextColor(Color.WHITE); setBackgroundColor(Color.rgb(48,40,68)); setOnClickListener{action()}; layoutParams=LinearLayout.LayoutParams(-1,dp(52)).apply{bottomMargin=dp(10)} }) }
